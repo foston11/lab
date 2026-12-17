@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070708">
+<title>MOTION LAB — Shuxrat</title>
+<meta name="description" content="Motion Lab: four experiments in motion by Shuxrat. CHROME, GRAVITY, LIFE and Digital Playground.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+  // Motion is an enhancement: without JS or with reduced motion the page is a plain, readable document.
+  (function (d) {
+    d.classList.add('js');
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('motion');
+    setTimeout(function () { if (!window.__ml) d.classList.remove('motion'); }, 6000);
+  })(document.documentElement);
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hud">
+  <a class="hud-mark" href="#hero" data-goto="hero" aria-label="Motion Lab, back to the start">MOTION LAB</a>
+  <i class="hud-progress" aria-hidden="true"></i>
+</header>
+
+<div class="veil" aria-hidden="true"></div>
+
+<main id="main">
+  <div class="track" aria-hidden="true"></div>
+
+  <!-- 00 — INDEX -->
+  <section class="scene s-hero" id="hero" aria-label="Motion Lab">
+    <canvas class="h-lattice" aria-hidden="true"></canvas>
+    <h1 class="hero-title" aria-label="Motion Lab">
+      <span class="ht-row ht-a"><span class="ht-word">MOTION</span></span>
+      <span class="ht-row ht-b"><span class="ht-word">LAB</span></span>
+    </h1>
+    <div class="hero-cue" aria-hidden="true"><i></i></div>
+  </section>
+
+  <!-- 02 — GRAVITY -->
+  <section class="scene s-gravity" id="gravity" aria-labelledby="gravity-h">
+    <canvas class="g-field" aria-hidden="true"></canvas>
+    <h2 class="g-title" id="gravity-h" aria-label="Gravity">GRAVIT<em>Y</em></h2>
+    <ul class="g-track" aria-label="Six systems">
+      <li class="g-orb"><div class="g-disc"><img src="media/gravity/nebula.webp" alt="Nebula: a two-armed spiral of particles" width="880" height="880" loading="lazy"></div><p><em>Nebula</em></p></li>
+      <li class="g-orb"><div class="g-disc"><img src="media/gravity/kepler.webp" alt="Kepler: a particle disk around a single star" width="880" height="880" loading="lazy"></div><p><em>Kepler</em></p></li>
+      <li class="g-orb"><div class="g-disc"><img src="media/gravity/binary.webp" alt="Binary: two stars orbiting inside a particle ring" width="880" height="880" loading="lazy"></div><p><em>Binary</em></p></li>
+      <li class="g-orb"><div class="g-disc"><img src="media/gravity/horizon.webp" alt="Horizon: a black hole with a lime photon ring" width="880" height="880" loading="lazy"></div><p><em>Horizon</em></p></li>
+      <li class="g-orb"><div class="g-disc"><img src="media/gravity/triad.webp" alt="Triad: three stars in orbit" width="880" height="880" loading="lazy"></div><p><em>Triad</em></p></li>
+      <li class="g-orb"><div class="g-disc"><img src="media/gravity/supernova.webp" alt="Supernova: particles thrown out from a collapsed core" width="880" height="880" loading="lazy"></div><p><em>Supernova</em></p></li>
+    </ul>
+    <div class="plate g-plate">
+      <div class="actions">
+        <button class="act" type="button" data-live="gravity" data-live-from=".g-orb.is-center .g-disc" data-magnetic data-cursor="open">Open live</button>
+        <a class="act act-quiet" href="https://github.com/foston11/gravity" target="_blank" rel="noopener">Source</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 — LIFE -->
+  <section class="scene s-life" id="life" aria-labelledby="life-h">
+    <canvas class="l-grid" aria-hidden="true"></canvas>
+    <figure class="l-film">
+      <video muted loop playsinline preload="none" poster="media/life/loop-poster.webp" width="960" height="600" aria-label="LIFE running: lime cells merge and split on a graphite field">
+        <source src="media/life/loop.webm" type="video/webm">
+        <source src="media/life/loop.mp4" type="video/mp4">
+      </video>
+    </figure>
+    <div class="plate l-plate">
+      <h2 class="l-mark" id="life-h" aria-label="Life"><span>L</span><span>I</span><span>F</span><span>e</span></h2>
+      <div class="actions">
+        <button class="act" type="button" data-live="life" data-live-from=".l-film" data-magnetic data-cursor="open">Open live</button>
+        <a class="act act-quiet" href="https://github.com/foston11/life" target="_blank" rel="noopener">Source</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 — DIGITAL PLAYGROUND -->
+  <section class="scene s-play" id="playground" aria-labelledby="play-h">
+    <canvas class="p-lattice" aria-hidden="true"></canvas>
+    <h2 class="p-title" id="play-h" aria-label="Digital Playground"><span class="pt-row">Digital</span> <span class="pt-row pt-2">Playground</span></h2>
+    <div class="p-deck">
+      <figure class="p-card"><img src="media/play/lattice.webp" alt="Lattice: a field of dots that turns lime around the pointer" width="600" height="375" loading="lazy"><figcaption><b>Lattice</b></figcaption></figure>
+      <figure class="p-card"><img src="media/play/sand.webp" alt="The word touch drawn in particles, scattering around the pointer" width="1328" height="481" loading="lazy"><figcaption><b>Sand</b></figcaption></figure>
+      <figure class="p-card"><img src="media/play/drift.webp" alt="Drift: particle trails following a flow field" width="653" height="721" loading="lazy"><figcaption><b>Drift</b></figcaption></figure>
+      <figure class="p-card"><img src="media/play/warp.webp" alt="Contour warp: lime and grey contour lines of warped noise" width="878" height="433" loading="lazy"><figcaption><b>Contour warp</b></figcaption></figure>
+    </div>
+    <div class="p-end">
+      <p class="p-line">Scroll is just a slow drag.</p>
+      <div class="plate p-plate">
+        <div class="actions">
+          <button class="act" type="button" data-live="playground" data-live-from=".p-line" data-magnetic data-cursor="open">Open live</button>
+          <a class="act act-quiet" href="https://github.com/foston11/portfolio" target="_blank" rel="noopener">Source</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 — CONTACT -->
+  <section class="scene s-outro" id="outro" aria-labelledby="outro-h">
+    <h2 class="o-name" id="outro-h">SHUXRAT</h2>
+    <ul class="o-links">
+      <li><a href="https://github.com/foston11" target="_blank" rel="noopener" data-magnetic>GitHub <span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://foston11.github.io/chrome/" target="_blank" rel="noopener">Chrome</a></li>
+      <li><a href="https://foston11.github.io/gravity/" target="_blank" rel="noopener">Gravity</a></li>
+      <li><a href="https://foston11.github.io/life/" target="_blank" rel="noopener">Life</a></li>
+      <li><a href="https://foston11.github.io/portfolio/" target="_blank" rel="noopener">Playground</a></li>
+    </ul>
+  </section>
+</main>
+
+<div class="live" role="dialog" aria-modal="true" aria-labelledby="live-name" hidden>
+  <div class="live-frame">
+    <iframe title="Live project" allow="fullscreen; accelerometer; gyroscope"></iframe>
+    <i class="live-load" aria-hidden="true"></i>
+  </div>
+  <div class="live-bar">
+    <span class="live-name" id="live-name"></span>
+    <a class="live-ext" href="#" target="_blank" rel="noopener">New tab ↗</a>
+    <button class="live-close" type="button">Close</button>
+  </div>
+</div>
+
+<div class="cursor" aria-hidden="true"><b class="cu-label"></b></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="goo" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.4"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7"/></filter>
+</svg>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
