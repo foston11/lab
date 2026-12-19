@@ -183,7 +183,7 @@ canvas.g-field, canvas.l-grid, canvas.p-lattice, canvas.h-lattice, .hero-cue, .v
 .p-title .ch { will-change: transform; }
 .motion .p-deck { position: absolute; left: 50%; top: 52%; width: min(64vw, 880px); aspect-ratio: 16 / 10; display: block; margin: 0; transform: translate(-50%, -50%); perspective: 1400px; }
 .motion .p-card { position: absolute; inset: 0; background: #151716; box-shadow: 0 40px 80px -30px rgba(0,0,0,.8); will-change: transform; transform-origin: 50% 100%; }
-.motion .p-card img { height: 100%; aspect-ratio: auto; }
+.motion .p-card img { height: 100%; aspect-ratio: auto; object-fit: contain; background: #111211; }
 .motion .p-card figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 36px 24px 22px; background: linear-gradient(transparent, rgba(8,9,8,.85)); }
 .motion .p-end { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; text-align: center; pointer-events: none; }
 .motion .p-end > * { pointer-events: auto; }
